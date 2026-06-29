@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Success Ecosystem | Mapúa IDL</title>
+    <meta name="description" content="Discover how Mapúa IDL's 360 student success ecosystem supports online learners with mentoring, peer networks, and proactive academic guidance.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Student Success Ecosystem | Mapúa IDL">
+    <meta property="og:description" content="Discover how Mapúa IDL's 360 student success ecosystem supports online learners with mentoring, peer networks, and proactive academic guidance.">
+    <meta property="og:site_name" content="Mapúa IDL">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Production Tailwind CSS (purged, no CDN) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        h1 em { color: #dcb360; }
+        .reveal-item { opacity: 0; transform: translateY(32px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .reveal-item.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="font-sans antialiased text-[#333] bg-[#f6f4ed] overflow-x-hidden">
+
+    <!-- Navigation -->
+    <div id="nav-placeholder" data-nav-theme="dark" data-nav-fixed="false"></div>
+
+    <!-- Hero Section -->
+    <section class="relative text-white py-40 px-8 md:px-16 lg:px-32 overflow-hidden bg-[#2a040a]">
+        <div class="absolute inset-0 z-0" style="background: radial-gradient(circle at 40% 50%, #8b1223 0%, #680b18 50%, #44040d 100%);"></div>
+        <div class="absolute inset-0 z-10 pointer-events-none opacity-[0.04]" style="background-image: url('data:image/svg+xml;utf8,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'n\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.8\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23n)\'/%3E%3C/svg%3E');"></div>
+
+        <div class="max-w-7xl w-full mx-auto relative z-20 pt-16 flex flex-col lg:flex-row lg:items-end gap-16">
+            <div class="lg:w-3/5">
+                <div class="font-mono text-[11px] tracking-[0.25em] text-[#dcb360] mb-6 uppercase flex items-center gap-4 reveal-item">
+                    <div class="w-8 h-px bg-[#dcb360]"></div>
+                    The Student Success Ecosystem
+                </div>
+                <h1 class="font-serif text-5xl md:text-[68px] leading-[1.05] text-white tracking-tight mb-6 reveal-item" style="transition-delay:0.1s;">
+                    Never Learn <em class="italic font-medium">Alone.</em>
+                </h1>
+                <p class="font-sans text-lg text-white/70 font-light max-w-2xl reveal-item" style="transition-delay:0.2s;">
+                    A 360-degree human support ecosystem designed for your digital journey — from proactive success coordinators to your very own life coach.
+                </p>
+            </div>
+            <div class="lg:w-2/5 reveal-item" style="transition-delay:0.3s;">
+                <div class="bg-white/10 border border-white/20 p-8 relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#C8102E] to-[#dcb360]"></div>
+                    <div class="font-serif text-2xl text-white font-normal leading-tight mb-3">Your Degree, Your Pace</div>
+                    <div class="font-mono text-[10px] tracking-[0.15em] text-[#dcb360] uppercase mb-4">Expanded Opportunities</div>
+                    <p class="font-sans text-[14px] text-white/70 leading-[1.7] font-light">
+                        Mapúa's OBE principles champion fair, flexible deadlines — accommodating working professionals, caregivers, and non-traditional learners. 24/7 technical support. Secure platforms. Your integrity protected.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Three Pillars -->
+    <main id="main-content" class="py-20 px-8 md:px-16 lg:px-32">
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-16 reveal-item">
+                <div class="font-mono text-[11px] tracking-[0.25em] text-[#A62D38] uppercase mb-4">Three Pillars of UOx Student Support</div>
+                <h2 class="font-serif text-4xl md:text-5xl text-[#1a1a1a] mb-4">Expert guidance, personal <em class="italic font-medium text-[#A62D38] font-serif">mentorship,</em> and proactive care.</h2>
+                <p class="font-sans text-[17px] text-[#555] leading-[1.7] font-light max-w-3xl mx-auto">
+                    We replace isolation with continuous connection. Our support loop ensures you always have the right person to talk to, exactly when you need them.
+                </p>
+            </div>
+
+            <!-- Pillar Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-20">
+
+                <!-- Card 1 -->
+                <div class="bg-white border border-[#e5e0d3] p-10 flex flex-col reveal-item group hover:border-[#C8102E] transition-colors duration-300">
+                    <div class="w-14 h-14 rounded-full bg-[#C8102E]/10 border border-[#C8102E]/20 flex items-center justify-center text-[#C8102E] text-2xl mb-8 group-hover:bg-[#C8102E] group-hover:text-white transition-colors duration-300">
+                        <i class="fa-regular fa-comments"></i>
+                    </div>
+                    <h3 class="font-serif text-[24px] text-[#1a1a1a] mb-2">Responsive Expert Faculty</h3>
+                    <h4 class="font-mono text-[10px] tracking-[0.1em] text-[#dcb360] uppercase mb-4">The 24-Hour Engagement Mandate</h4>
+                    <p class="font-sans text-[15px] text-[#555] leading-[1.6] font-light mt-auto">
+                        You will never be left waiting. Our UOx Facilitators are mandated to acknowledge and respond to your course queries within 24 hours, Monday through Saturday. Expect comprehensive feedback on assignments within 7 to 10 working days.
+                    </p>
+                </div>
+
+                <!-- Card 2 (featured) -->
+                <div class="bg-[#C8102E] border border-[#C8102E] p-10 flex flex-col reveal-item" style="transition-delay:0.1s;">
+                    <div class="w-14 h-14 rounded-full bg-white/20 border border-white/30 flex items-center justify-center text-white text-2xl mb-8">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="font-serif text-[24px] text-white mb-2">Your Personal Life Coach</h3>
+                    <h4 class="font-mono text-[10px] tracking-[0.1em] text-white uppercase mb-4">Mentorship Beyond Academics</h4>
+                    <p class="font-sans text-[15px] text-white leading-[1.6] font-light mt-auto">
+                        Every student is supported by a dedicated Life Coach providing weekly check-ins. They help you master time and stress management, develop a resilient mindset, and maintain the self-discipline required to thrive in a digital environment.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white border border-[#e5e0d3] p-10 flex flex-col reveal-item group hover:border-[#C8102E] transition-colors duration-300" style="transition-delay:0.2s;">
+                    <div class="w-14 h-14 rounded-full bg-[#C8102E]/10 border border-[#C8102E]/20 flex items-center justify-center text-[#C8102E] text-2xl mb-8 group-hover:bg-[#C8102E] group-hover:text-white transition-colors duration-300">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="font-serif text-[24px] text-[#1a1a1a] mb-2">Proactive Success Coordination</h3>
+                    <h4 class="font-mono text-[10px] tracking-[0.1em] text-[#dcb360] uppercase mb-4">Data-Driven Student Retention</h4>
+                    <p class="font-sans text-[15px] text-[#555] leading-[1.6] font-light mt-auto">
+                        Our Student Success Coordinators actively monitor your engagement through Blackboard analytics. If you miss a deadline or show signs of disengagement, we proactively reach out to offer customized interventions and academic advising.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Stats Band -->
+            <div class="bg-[#1a1a1a] p-12 md:p-16 grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-0 reveal-item">
+                <div class="text-center md:border-r border-white/10">
+                    <div class="font-serif text-5xl text-[#dcb360] mb-2">24h</div>
+                    <div class="font-mono text-[11px] tracking-[0.2em] text-white/80 uppercase">Facilitator Response Time</div>
+                </div>
+                <div class="text-center md:border-r border-white/10">
+                    <div class="font-serif text-5xl text-[#dcb360] mb-2">360°</div>
+                    <div class="font-mono text-[11px] tracking-[0.2em] text-white/80 uppercase">Support Ecosystem</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-serif text-5xl text-[#dcb360] mb-2">1:1</div>
+                    <div class="font-mono text-[11px] tracking-[0.2em] text-white/80 uppercase">Dedicated Life Coach</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- CTA -->
+    <section class="w-full bg-[#C8102E] py-20 px-8 md:px-16 text-center border-t border-[#A62D38]">
+        <h2 class="font-serif text-4xl md:text-5xl text-white mb-6 reveal-item">
+            Ready to begin with <em class="italic font-medium text-white font-serif">full support?</em>
+        </h2>
+        <p class="font-sans text-lg text-white max-w-2xl mx-auto mb-10 font-light reveal-item" style="transition-delay:0.1s;">
+            Apply today and gain access to Mapúa's complete student success ecosystem from day one.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-5 reveal-item" style="transition-delay:0.2s;">
+            <a href="https://admissions.mapua.edu.ph/" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] tracking-[0.25em] uppercase text-[#1a1a1a] bg-[#dcb360] hover:bg-white transition-colors px-10 py-4 inline-block font-semibold">Apply Now</a>
+            <a href="faq.html" class="font-mono text-[11px] tracking-[0.25em] uppercase text-white border border-white/40 hover:bg-white/10 transition-colors px-10 py-4 inline-block">Read the FAQ</a>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+        });
+    </script>
+
+    <script src="assets/js/nav.js" defer></script>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    <script src="assets/js/footer.js" defer></script>
+
+</body>
+</html>

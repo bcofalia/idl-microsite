@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BA Multimedia Arts Online | Mapúa IDL</title>
+    <meta name="description" content="Earn a fully online BA in Multimedia Arts from Mapúa IDL. Master design, animation, and digital media in a CHED-recognized, UOx-powered program.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BA Multimedia Arts Online | Mapúa IDL">
+    <meta property="og:description" content="Earn a fully online BA in Multimedia Arts from Mapúa IDL. Master design, animation, and digital media in a CHED-recognized, UOx-powered program.">
+    <meta property="og:site_name" content="Mapúa IDL">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Production Tailwind CSS (purged, no CDN) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+
+        h1 em { color: #dcb360; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Dynamic Reveal Animations */
+        .reveal-item { opacity: 0; visibility: hidden; }
+        @keyframes revealUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes revealScale { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: scale(1); } }
+        @keyframes revealRight { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes revealLeft { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+        .anim-up { animation: revealUp 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; visibility: visible; }
+        .anim-scale { animation: revealScale 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; visibility: visible; }
+        .anim-right { animation: revealRight 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; visibility: visible; }
+        .anim-left { animation: revealLeft 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; visibility: visible; }
+    
+    </style>
+</head>
+<body class="font-sans antialiased text-[#333] bg-[#f6f4ed] overflow-x-hidden">
+
+    <!-- Navigation -->
+    <div id="nav-placeholder" data-nav-theme="dark" data-nav-fixed="true"></div>
+    <!-- Hero Section -->
+    <section class="relative text-white min-h-[90vh] flex flex-col justify-center py-20 px-8 md:px-16 lg:px-32 overflow-hidden bg-[#2a040a]">
+        <div class="absolute inset-0 z-0 bg-[#680b18]" style="background: radial-gradient(circle at 60% 40%, #8b1223 0%, #680b18 50%, #44040d 100%);"></div>
+        <div class="absolute inset-0 z-0 bg-cover bg-center opacity-25 mix-blend-screen" style="background-image: url('assets/img/hero_multimedia_arts.webp');"></div>
+        <div class="absolute inset-0 z-10 pointer-events-none opacity-[0.04]" style="background-image: url('data:image/svg+xml;utf8,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.8\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E');"></div>
+
+        <main id="main-content" class="max-w-5xl w-full mx-auto relative z-20 mt-16">
+            
+            <!-- Breadcrumb / Header -->
+            <div class="font-mono text-[11px] tracking-[0.25em] text-[#e0cfbd] mb-16 uppercase flex items-center gap-5">
+                <a href="index.html" class="hover:text-white transition-colors">IDL</a>
+                <span class="text-white/30 font-sans font-light">/</span>
+                <a href="programs.html" class="hover:text-white transition-colors">Undergraduate</a>
+                <span class="text-white/30 font-sans font-light">/</span>
+                <span class="text-white/70">Multimedia Arts</span>
+            </div>
+
+            <!-- Section Title -->
+            <div class="flex items-center gap-5 mb-8">
+                <div class="h-[1px] w-10 bg-[#dcb360]/70"></div>
+                <div class="font-sans text-[11px] tracking-[0.3em] font-medium text-white/90 uppercase">
+                    BA · Multimedia Arts
+                </div>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-[80px] leading-[1.1] mb-10 text-white tracking-tight reveal-item">
+                Merge boundless creativity<br>with <em class="italic font-medium pr-2 font-serif">high-end</em> technology.
+            </h1>
+
+            <!-- Description -->
+            <p class="font-sans text-lg md:text-[22px] text-white/80 leading-[1.6] max-w-[850px] mb-12 font-light reveal-item" data-delay="0.1s">
+                Mapúa University’s fully online Multimedia Arts program bridges the gap between classical art fundamentals and modern digital pipelines. In this highly engaging, asynchronous environment, students explore graphic design, 2D/3D animation, video production, and interactive web design. Designed for future creative directors and digital artists, the curriculum ensures you graduate with a robust portfolio and the technical prowess to dominate the creative industry.
+            </p>
+
+            <!-- Divider -->
+            <div class="h-px w-full bg-white/10 mb-12 reveal-item" data-delay="0.2s"></div>
+
+            <!-- Meta Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 mt-4 reveal-item" data-delay="0.3s">
+                <div>
+                    <h3 class="font-mono text-[12px] tracking-[0.2em] text-white/70 uppercase mb-3 font-semibold">Degree Course</h3>
+                    <p class="font-serif text-[32px] text-white tracking-wide font-bold">BA Multimedia Arts</p>
+                </div>
+                <div>
+                    <h3 class="font-mono text-[12px] tracking-[0.2em] text-white/70 uppercase mb-3 font-semibold">Format</h3>
+                    <p class="font-serif text-[32px] text-white tracking-wide font-bold">Fully Online · UOx</p>
+                </div>
+                <div>
+                    <h3 class="font-mono text-[12px] tracking-[0.2em] text-white/70 uppercase mb-3 font-semibold">Pacing</h3>
+                    <p class="font-serif text-[32px] text-white tracking-wide font-bold">Asynchronous · Guided</p>
+                </div>
+            </div>
+
+        </main>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="py-12 px-8 md:px-16 lg:px-32 relative z-20 border-b border-[#e5e0d3]">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 md:gap-24 items-center">
+            
+            <div class="md:w-1/2 order-first md:order-first">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-[1px] w-8 bg-[#dcb360]"></div>
+                    <div class="font-mono text-[11px] tracking-[0.25em] font-medium text-[#A62D38] uppercase">
+                        Overview
+                    </div>
+                </div>
+                <h2 class="font-serif text-4xl md:text-5xl lg:text-[44px] leading-[1.1] text-[#1a1a1a] mb-8 reveal-item">
+                    A program built <br><em class="italic font-medium pr-1 font-serif text-[#1a1a1a]">for outcomes.</em>
+                </h2>
+                <div class="font-sans text-[17px] text-[#4a4a4a] leading-[1.7] space-y-6 font-light pt-2 reveal-item" data-delay="0.1s">
+                    <p>Mapúa University’s fully online Multimedia Arts program bridges the gap between classical art fundamentals and modern digital pipelines. In this highly engaging, asynchronous environment, students explore graphic design, 2D/3D animation, video production, and interactive web design. Designed for future creative directors and digital artists, the curriculum ensures you graduate with a robust portfolio and the technical prowess to dominate the creative industry.</p>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 order-last md:order-last reveal-item" data-delay="0.2s">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <img loading="lazy" src="assets/img/overview_ba_multimedia_arts.webp" alt="Multimedia Arts Overview" class="w-full h-auto object-cover aspect-[4/3] transform hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 border border-black/10 rounded-2xl pointer-events-none"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Objectives & Outcomes Section -->
+    <section class="flex flex-col md:flex-row relative z-20 border-b border-[#e5e0d3]">
+        
+        <!-- SECTION A -->
+        <div class="md:w-1/2 py-20 px-8 md:px-16 lg:pl-32 lg:pr-24 bg-[#f6f4ed]">
+            <div class="max-w-lg ml-auto">
+                <div class="font-mono text-[10px] tracking-[0.25em] font-medium text-[#A62D38] uppercase mb-8">
+                    // Section A
+                </div>
+                <h3 class="font-serif text-[32px] text-[#1a1a1a] mb-4 leading-tight">Program Objectives</h3>
+                <p class="font-sans text-[16px] text-[#555] mb-12 font-light">What graduates of this program are prepared to accomplish.</p>
+                
+                <ul class="space-y-8">
+                    
+        <li class="flex gap-5 reveal-item" data-delay="0s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                <strong class="font-medium text-[#1a1a1a]">Develop a strong</strong> foundation in both traditional artistic principles and cutting-edge digital media technologies.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.1s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                <strong class="font-medium text-[#1a1a1a]">Produce industry-standard interactive</strong> media, animation, graphic design, and video content.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.2s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                <strong class="font-medium text-[#1a1a1a]">Understand the business</strong> ventures, marketing strategies, and ethical standards required in the creative industry.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.30000000000000004s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                <strong class="font-medium text-[#1a1a1a]">Cultivate a unique</strong> artistic voice while effectively collaborating on multidisciplinary creative projects.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.4s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                <strong class="font-medium text-[#1a1a1a]">Demonstrate proficiency in</strong> utilizing modern digital tools and software for various multimedia applications.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.5s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                <strong class="font-medium text-[#1a1a1a]">Apply critical thinking</strong> and problem-solving skills to conceptualize and execute comprehensive creative campaigns.
+            </p>
+        </li>
+    
+                </ul>
+            </div>
+        </div>
+
+        <!-- SECTION B -->
+        <div class="md:w-1/2 py-20 px-8 md:px-16 lg:pr-32 lg:pl-24 bg-[#A62D38]">
+            <div class="max-w-lg mr-auto">
+                <div class="font-mono text-[10px] tracking-[0.25em] font-medium text-[#dcb360] uppercase mb-8">
+                    // Section B
+                </div>
+                <h3 class="font-serif text-[32px] text-white mb-4 leading-tight">Program Outcomes</h3>
+                <p class="font-sans text-[16px] text-white/70 mb-12 font-light">The specific competencies our curriculum develops.</p>
+                
+                <ul class="space-y-8">
+                    
+        <li class="flex gap-5 reveal-item" data-delay="0s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-white/90 leading-[1.6]">
+                <strong class="font-medium text-white">Execute advanced 2D</strong> and 3D animation pipelines, digital storyboarding, and visual effects.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.1s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-white/90 leading-[1.6]">
+                <strong class="font-medium text-white">Manage comprehensive video</strong> production, from cinematography and scriptwriting to digital sound editing.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.2s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-white/90 leading-[1.6]">
+                <strong class="font-medium text-white">Combine typography, vector</strong> art, and UI/UX principles to create immersive web and interactive experiences.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.30000000000000004s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-white/90 leading-[1.6]">
+                <strong class="font-medium text-white">Curate a professional</strong> portfolio that showcases a mastery of multimedia tools and creative problem-solving.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.4s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-white/90 leading-[1.6]">
+                <strong class="font-medium text-white">Design engaging visual</strong> identities and branding strategies that resonate with diverse target audiences.
+            </p>
+        </li>
+    
+        <li class="flex gap-5 reveal-item" data-delay="0.5s">
+            <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+            <p class="font-sans text-[15px] text-white/90 leading-[1.6]">
+                <strong class="font-medium text-white">Integrate emerging technologies</strong> such as AR/VR into multimedia projects to push creative boundaries.
+            </p>
+        </li>
+    
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Career Opportunities Section -->
+    <section class="py-12 px-8 md:px-16 lg:px-32 relative z-20">
+        <div class="max-w-6xl mx-auto mb-16 flex flex-col md:flex-row gap-12 md:gap-24 items-end">
+            <div class="md:w-1/2">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="h-[1px] w-8 bg-[#dcb360]"></div>
+                    <div class="font-mono text-[11px] tracking-[0.25em] font-medium text-[#A62D38] uppercase">
+                        Where You'll Go
+                    </div>
+                </div>
+                <h2 class="font-serif text-5xl lg:text-[52px] leading-[1.1] text-[#1a1a1a] tracking-tight">
+                    Career <em class="italic font-medium pr-1 text-[#A62D38] font-serif">opportunities.</em>
+                </h2>
+            </div>
+            <div class="md:w-1/2">
+                <p class="font-sans text-[17px] text-[#4a4a4a] leading-[1.6] font-light max-w-lg mb-2">
+                    Graduates of this program pursue roles across industry, academia, and public service. Below are common career paths our alumni have taken &mdash; though far from the only ones.
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto border-t border-l border-[#e5e0d3] mb-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                
+        <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors reveal-item" data-delay="0s">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">01</span>
+            </div>
+            <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">3D Animator/Motion Designer</h4>
+            <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                Create compelling animations and visual effects for games, film, and digital media.
+            </p>
+        </div>
+    
+        <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors reveal-item" data-delay="0.1s">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">02</span>
+            </div>
+            <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Video Producer/Director</h4>
+            <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                Oversee the end-to-end process of video production, including cinematography and post-production.
+            </p>
+        </div>
+    
+        <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors reveal-item" data-delay="0.2s">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">03</span>
+            </div>
+            <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">UI/UX Designer</h4>
+            <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                Design intuitive, interactive, and visually stunning web and mobile application experiences.
+            </p>
+        </div>
+    
+        <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors reveal-item" data-delay="0s">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">04</span>
+            </div>
+            <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Art Director</h4>
+            <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                Lead creative teams in executing visual concepts, branding campaigns, and multimedia projects.
+            </p>
+        </div>
+    
+        <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors reveal-item" data-delay="0.1s">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">05</span>
+            </div>
+            <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Graphic Designer</h4>
+            <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                Craft compelling visual communications for advertising, publishing, and digital marketing.
+            </p>
+        </div>
+    
+        <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors reveal-item" data-delay="0.2s">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">06</span>
+            </div>
+            <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Creative Director</h4>
+            <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                Lead and inspire creative teams to deliver impactful multimedia campaigns for high-profile clients.
+            </p>
+        </div>
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="w-full bg-[#680b18] py-20 px-8 md:px-16 text-center border-t border-[#44040d]">
+        <h2 class="font-serif text-4xl md:text-5xl text-white mb-6 reveal-item">Ready to <em class="italic font-medium pr-1 text-[#dcb360] font-serif">begin?</em></h2>
+        <p class="font-sans text-lg text-white/80 max-w-2xl mx-auto mb-10 font-light reveal-item" data-delay="0.1s">Join Mapúa University's fully online program and take the first step toward a transformative career.</p>
+        <div class="reveal-item" data-delay="0.2s">
+            <a href="https://admissions.mapua.edu.ph/" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] tracking-[0.25em] uppercase text-[#1a1a1a] bg-[#dcb360] border border-[#dcb360] hover:bg-[#e8c477] transition-colors px-8 py-4 inline-block font-semibold">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Related Programs -->
+    <section class="py-16 px-8 md:px-16 lg:px-32 bg-[#f6f4ed] border-t border-[#e5e0d3]">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="font-mono text-[11px] tracking-[0.25em] font-medium text-[#A62D38] uppercase mb-8">Related Programs</h3>
+            <div class="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar">
+                
+        <a href="program_bs_business_administration.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSBA</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Business Administration</h4>
+        </a>
+    
+        <a href="program_bs_computer_engineering.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.1s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSCPE</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Computer Engineering</h4>
+        </a>
+    
+        <a href="program_bs_computer_science.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.2s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSCS</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Computer Science</h4>
+        </a>
+    
+        <a href="program_bs_data_science.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.30000000000000004s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSDS</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Data Science</h4>
+        </a>
+    
+        <a href="program_bs_electrical_engineering.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.4s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSEE</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Electrical Engineering</h4>
+        </a>
+    
+        <a href="program_bs_electronics_engineering.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.5s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSECE</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Electronics Engineering</h4>
+        </a>
+    
+        <a href="program_bs_industrial_engineering.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.6000000000000001s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSIE</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Industrial Engineering</h4>
+        </a>
+    
+        <a href="program_bs_information_technology.html" class="snap-start shrink-0 w-[280px] border border-[#e5e0d3] bg-white p-8 hover:bg-[#A62D38] hover:border-[#A62D38] group transition-colors duration-300 reveal-item" data-delay="0.7000000000000001s">
+            <div class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360] mb-4">BSIT</div>
+            <h4 class="font-serif text-[20px] text-[#1a1a1a] group-hover:text-white mb-2 leading-snug">BS Information Technology</h4>
+        </a>
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Reveal Script -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const animTypes = ['anim-up', 'anim-scale', 'anim-right', 'anim-left'];
+            const sessionAnim = animTypes[Math.floor(Math.random() * animTypes.length)];
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const delay = entry.target.getAttribute('data-delay') || '0s';
+                        entry.target.style.animationDelay = delay;
+                        entry.target.classList.add(sessionAnim);
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+            document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+        });
+    </script>
+
+    <script src="assets/js/nav.js" defer></script>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    <script src="assets/js/footer.js" defer></script>
+
+</body>
+</html>

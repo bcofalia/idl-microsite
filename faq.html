@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions | Mapúa UOX</title>
+    <meta name="description" content="Get answers about Mapúa IDL tuition, the MPASS admission assessment, online exam integrity, credit transfers, and enrollment requirements.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Frequently Asked Questions | Mapúa UOX">
+    <meta property="og:description" content="Get answers about Mapúa IDL tuition, the MPASS admission assessment, online exam integrity, credit transfers, and enrollment requirements.">
+    <meta property="og:site_name" content="Mapúa IDL">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Production Tailwind CSS (purged, no CDN) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        h1 em { color: #dcb360; }
+        .accordion-content {
+            transition: max-height 0.35s ease, opacity 0.35s ease;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        .accordion-content.open {
+            max-height: 600px;
+            opacity: 1;
+        }
+        .reveal-item { opacity: 0; transform: translateY(32px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .reveal-item.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="font-sans antialiased text-[#333] bg-[#f6f4ed] overflow-x-hidden">
+
+    <!-- Navigation -->
+    <div id="nav-placeholder" data-nav-theme="dark" data-nav-fixed="false"></div>
+
+    <!-- Hero Section -->
+    <section class="relative text-white py-40 px-8 md:px-16 lg:px-32 overflow-hidden bg-[#2a040a]">
+        <div class="absolute inset-0 z-0" style="background: radial-gradient(circle at 30% 60%, #8b1223 0%, #680b18 50%, #44040d 100%);"></div>
+        <div class="absolute inset-0 z-10 pointer-events-none opacity-[0.04]" style="background-image: url('data:image/svg+xml;utf8,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'n\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.8\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23n)\'/%3E%3C/svg%3E');"></div>
+
+        <div class="max-w-4xl w-full mx-auto relative z-20 pt-16">
+            <div class="font-mono text-[11px] tracking-[0.25em] text-[#dcb360] mb-6 uppercase flex items-center gap-4 reveal-item">
+                <div class="w-8 h-px bg-[#dcb360]"></div>
+                Clarity &amp; Confidence for Your Digital Journey
+            </div>
+            <h1 class="font-serif text-5xl md:text-[68px] leading-[1.05] text-white tracking-tight mb-6 reveal-item" style="transition-delay:0.1s;">
+                Frequently Asked <em class="italic font-medium">Questions.</em>
+            </h1>
+            <p class="font-sans text-lg text-white/70 font-light max-w-2xl reveal-item" style="transition-delay:0.2s;">
+                Organized into logical pillars so you can instantly find the reassurance you need to proceed with confidence.
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <main id="main-content" class="py-20 px-8 md:px-16 lg:px-32">
+        <div class="max-w-4xl w-full mx-auto">
+            <div class="space-y-16">
+
+                <!-- Pillar 1 -->
+                <div class="reveal-item">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="font-mono text-[11px] tracking-[0.2em] text-white bg-[#C8102E] px-4 py-1.5">PILLAR 1</span>
+                        <h2 class="font-serif text-[28px] text-[#1a1a1a]">The UOx Learning Experience</h2>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">What exactly is a fully online program, and how does it differ from a regular degree?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                While a regular degree program uses a blended mode of onsite and online delivery, Mapúa's fully online programs are delivered 100% online, encompassing all laboratory and field courses. Furthermore, the teaching and learning activities are designed to be completely asynchronous, requiring no real-time interaction between you and your professors.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">Is the quality of education the same as a traditional on-campus degree?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Absolutely. Mapúa's fully online programs offer the exact same excellent quality of education, curriculum, credit units, and student outcomes as their regular degree counterparts. Upon completion, you will be conferred a standard Mapúa University degree and receive your diploma.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">Are Mapúa's fully online programs officially recognized?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Yes. Our fully online bachelor's and master's degree programs are officially approved by the Commission on Higher Education (CHED), guaranteeing the same quality of education as on-campus, face-to-face programs.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">How is learning facilitated remotely?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Learning is driven by Mapúa's powerful learning management system, the Cardinal EDGE. This platform allows you to access all your coursework, up-to-date resources, and learning tools anytime and anywhere that suits your schedule.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="reveal-item" style="transition-delay:0.1s;">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="font-mono text-[11px] tracking-[0.2em] text-[#1a1a1a] bg-[#dcb360] px-4 py-1.5">PILLAR 2</span>
+                        <h2 class="font-serif text-[28px] text-[#1a1a1a]">Flexibility &amp; Student Support</h2>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">I am a working professional. Is this program right for me?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Yes. The "anytime, anywhere" asynchronous design ensures that your education does not interfere with your work, chores, or personal passions. It is an ideal format for working students, professionals seeking career shifts, or individuals aiming to finish their college degrees while earning.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">Will I receive academic support even if I am learning remotely?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                You are never alone in the digital ecosystem. Mapúa provides fully online students with close assistance through dedicated Life Coaches. These coaches act as your advisers throughout your academic journey, assisting with goal setting, time management, social skills coaching, career advising, and other university transactions.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">Can a student in a fully online program shift to a blended (on-campus) program later on?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Students enrolled in a fully online program are generally expected to complete their degree in the fully online mode. However, on a case-to-case basis, a one-time approval to shift to the regular blended program may be granted.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="reveal-item" style="transition-delay:0.2s;">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="font-mono text-[11px] tracking-[0.2em] text-white bg-[#C8102E] px-4 py-1.5">PILLAR 3</span>
+                        <h2 class="font-serif text-[28px] text-[#1a1a1a]">Admissions &amp; Financial Investment</h2>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">Does Mapúa require a traditional entrance exam for online degrees?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                No. Admission is conducted through the Mapúa Program Placement Assessment (MPASS). The MPASS is administered entirely online to assess your profile and match you with suitable program opportunities.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">When is the enrollment period?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Mapúa operates on a highly efficient trimester system, allowing you the flexibility to apply and enroll during any term. Student loads for those enrolling in later terms will simply be subject to the subjects available for that specific term.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">How much is the tuition, and are there installment options available?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Tuition fees range from ₱47,000 to ₱60,000 per term, depending on your enrolled unit load. Because it is fully online, you immediately save on transportation, boarding, laboratory, miscellaneous, and utility fees. If you cannot pay in full, Mapúa offers flexible installment terms: choose an Initial Downpayment-Midterm-Finals structure of either <strong class="font-medium text-[#1a1a1a]">40%-30%-30%</strong> or <strong class="font-medium text-[#1a1a1a]">20%-40%-40%</strong>.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="reveal-item" style="transition-delay:0.3s;">
+                    <div class="flex items-center gap-4 mb-8">
+                        <span class="font-mono text-[11px] tracking-[0.2em] text-[#1a1a1a] bg-[#dcb360] px-4 py-1.5">PILLAR 4</span>
+                        <h2 class="font-serif text-[28px] text-[#1a1a1a]">Technical Integrity &amp; Examinations</h2>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">How do I take my exams, and is there a time limit?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                All examinations and academic activities are conducted securely online through the Cardinal EDGE. Online exams do have strict time limits, which vary depending on the specific type of examination being taken.
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-[#e5e0d3] overflow-hidden">
+                            <button class="w-full text-left px-6 py-5 flex items-start sm:items-center justify-between focus:outline-none" onclick="toggleAccordion(this)">
+                                <span class="font-sans font-medium text-[16px] text-[#1a1a1a] pr-4">What should I do if I lose my internet connection during an exam?</span>
+                                <i class="fa-solid fa-plus text-[#C8102E] mt-1 sm:mt-0 transition-transform duration-300 text-sm shrink-0"></i>
+                            </button>
+                            <div class="px-6 pb-6 accordion-content text-[#555] font-sans text-[15px] leading-[1.7] font-light">
+                                Students are expected to ensure the stability of their internet connection prior to taking an exam, and must inform professors ahead of time if the connection is known to be unstable. If an unexpected outage occurs during the test, you must immediately contact your professor to report the problem and discuss how to continue your examination.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Still have questions CTA -->
+            <div class="mt-20 bg-[#C8102E] p-12 text-center reveal-item">
+                <h3 class="font-serif text-3xl text-white mb-4">Still have questions?</h3>
+                <p class="font-sans text-white font-light mb-8">Our admissions team is ready to help you take the next step.</p>
+                <a href="admissions.html" class="font-mono text-[11px] tracking-[0.25em] uppercase text-[#1a1a1a] bg-[#dcb360] px-8 py-4 inline-block font-semibold hover:bg-white transition-colors">Visit Admissions</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function toggleAccordion(btn) {
+            const content = btn.nextElementSibling;
+            const icon = btn.querySelector('i');
+            const isOpen = content.classList.contains('open');
+            document.querySelectorAll('.accordion-content').forEach(c => c.classList.remove('open'));
+            document.querySelectorAll('button i.fa-plus').forEach(i => i.style.transform = 'rotate(0deg)');
+            if (!isOpen) {
+                content.classList.add('open');
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+        });
+    </script>
+
+    <script src="assets/js/nav.js" defer></script>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    <script src="assets/js/footer.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institute for Digital Learning | Mapúa UOX</title>
+    <meta name="description" content="Mapúa IDL offers 9 fully online undergraduate degrees powered by the UOX framework — CHED-recognized, globally competitive, 100% asynchronous.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Institute for Digital Learning | Mapúa UOX">
+    <meta property="og:description" content="Mapúa IDL offers 9 fully online undergraduate degrees powered by the UOX framework — CHED-recognized, globally competitive, 100% asynchronous.">
+    <meta property="og:site_name" content="Mapúa IDL">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Production Tailwind CSS (purged, no CDN) -->
+    <link rel="stylesheet" href="assets/css/tailwind.css">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+
+        /* Adjusting serif italics to be specifically elegant gold */
+        h1 em {
+            color: #dcb360; /* Soft, elegant gold that reads well on deep red */
+        }
+
+        /* Page Loader Styles */
+        #page-loader {
+            position: fixed;
+            inset: 0;
+            background-color: #121212;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+        }
+        #page-loader.loaded {
+            opacity: 0;
+            visibility: hidden;
+        }
+        .loader-ring {
+            width: 80px;
+            height: 80px;
+            position: relative;
+        }
+        .loader-ring::before,
+        .loader-ring::after {
+            content: '';
+            box-sizing: border-box;
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px solid transparent;
+        }
+        .loader-ring::before {
+            border-top-color: #C8102E; /* Mapua Red */
+            border-right-color: #C8102E;
+            animation: spin 1.5s linear infinite;
+        }
+        .loader-ring::after {
+            border-bottom-color: #dcb360; /* Mapua Gold */
+            border-left-color: #dcb360;
+            animation: spin 1s linear infinite reverse;
+        }
+        .loader-logo-wrapper {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse-opacity 2s ease-in-out infinite;
+        }
+        .loader-logo-wrapper i {
+            font-size: 24px;
+            color: white;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        @keyframes pulse-opacity {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+    
+    </style>
+</head>
+<body class="font-sans antialiased text-[#333] bg-[#f6f4ed] overflow-x-hidden">
+
+    <!-- Page Loader -->
+    <div id="page-loader">
+        <div class="loader-ring">
+            <div class="loader-logo-wrapper">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div id="nav-placeholder" data-nav-theme="light" data-nav-fixed="false"></div>
+
+    <!-- Hero Section -->
+    <section class="relative text-white min-h-[95vh] flex flex-col justify-center py-24 px-8 md:px-16 lg:px-32 overflow-hidden bg-[#2a040a]">
+        <!-- Deep red gradient background -->
+        <div class="absolute inset-0 z-0 bg-[#680b18]" style="background: radial-gradient(circle at 60% 40%, #8b1223 0%, #680b18 50%, #44040d 100%);"></div>
+        <!-- Hero Background Image (blended) -->
+        <div class="absolute inset-0 z-0 bg-cover bg-center opacity-25 mix-blend-screen" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');"></div>
+        <!-- Texture overlay restricted to hero -->
+        <div class="absolute inset-0 z-10 pointer-events-none opacity-[0.04]" style="background-image: url('data:image/svg+xml;utf8,%3Csvg viewBox=\'0 0 200 200\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cfilter id=\'noiseFilter\'%3E%3CfeTurbulence type=\'fractalNoise\' baseFrequency=\'0.8\' numOctaves=\'3\' stitchTiles=\'stitch\'/%3E%3C/filter%3E%3Crect width=\'100%25\' height=\'100%25\' filter=\'url(%23noiseFilter)\'/%3E%3C/svg%3E');"></div>
+
+        <main id="main-content" class="max-w-7xl w-full mx-auto relative z-20 mt-12">
+
+            <!-- Breadcrumb / Header -->
+            <div class="font-mono text-[11px] tracking-[0.25em] text-[#e0cfbd] mb-16 uppercase flex items-center gap-5">
+                <span>Mapúa University</span>
+                <span class="text-white/30 font-sans font-light">/</span>
+                <span>Institute for Digital Learning</span>
+                <span class="text-white/30 font-sans font-light">/</span>
+                <span>UOx</span>
+            </div>
+
+            <!-- Section Title -->
+            <div class="flex items-center gap-5 mb-8">
+                <div class="h-[1px] w-10 bg-[#dcb360]/70"></div>
+                <div class="font-sans text-[11px] tracking-[0.3em] font-medium text-white uppercase">
+                    100% Fully Online Undergraduate Degrees
+                </div>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-[80px] leading-[1.1] mb-10 text-white tracking-tight max-w-5xl">
+                Future-proof your ambition with the <em class="italic font-medium pr-2 font-serif">ultimate</em> digital ecosystem.
+            </h1>
+
+            <!-- Description -->
+            <p class="font-sans text-lg md:text-[22px] text-white leading-[1.6] max-w-[850px] mb-12 font-light">
+                Welcome to the Institute for Digital Learning (IDL) at Mapúa University. We offer fully online, globally competitive programs powered by the Ubiquitous Online Experience (UOX) framework — designed to deliver world-class education, anywhere.
+            </p>
+
+            <!-- CTAs -->
+            <div class="flex flex-col sm:flex-row gap-5 mb-16">
+                <a href="programs.html" class="bg-[#dcb360] text-[#2a040a] font-mono text-[11px] tracking-[0.25em] uppercase font-semibold px-8 py-4 hover:bg-[#e8c477] transition-colors text-center">
+                    Explore 9 Online Programs
+                </a>
+                <a href="uox_engine.html" class="border border-white/30 text-white font-mono text-[11px] tracking-[0.25em] uppercase font-medium px-8 py-4 hover:bg-white/10 hover:border-white/60 transition-colors text-center">
+                    Discover the UOX Advantage
+                </a>
+            </div>
+
+            <!-- Divider -->
+            <div class="h-px w-full bg-white/10 mb-12"></div>
+
+            <!-- Meta Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 mt-4">
+                <div>
+                    <h3 class="font-mono text-[12px] tracking-[0.2em] text-white uppercase mb-3 font-semibold">Recognition</h3>
+                    <p class="font-serif text-[28px] text-white tracking-wide font-bold leading-tight">Wharton Gold Award</p>
+                    <p class="font-sans text-[13px] text-white/80 mt-1 font-light">Digital Readiness</p>
+                </div>
+                <div>
+                    <h3 class="font-mono text-[12px] tracking-[0.2em] text-white uppercase mb-3 font-semibold">Alliance</h3>
+                    <p class="font-serif text-[28px] text-white tracking-wide font-bold leading-tight">ASU &middot; CINTANA</p>
+                    <p class="font-sans text-[13px] text-white/80 mt-1 font-light">Global Academic Partner</p>
+                </div>
+                <div>
+                    <h3 class="font-mono text-[12px] tracking-[0.2em] text-white uppercase mb-3 font-semibold">Compliance</h3>
+                    <p class="font-serif text-[28px] text-white tracking-wide font-bold leading-tight">CHED ODeL</p>
+                    <p class="font-sans text-[13px] text-white/80 mt-1 font-light">Government Recognition</p>
+                </div>
+            </div>
+
+        </main>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="py-20 px-8 md:px-16 lg:px-32 relative z-20 border-b border-[#e5e0d3]">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 md:gap-24 items-center">
+
+            <div class="md:w-1/2 order-first md:order-first">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="h-[1px] w-8 bg-[#dcb360]"></div>
+                    <div class="font-mono text-[11px] tracking-[0.25em] font-medium text-[#A62D38] uppercase">
+                        About IDL
+                    </div>
+                </div>
+                <h2 class="font-serif text-4xl md:text-5xl lg:text-[44px] leading-[1.1] text-[#1a1a1a] mb-8">
+                    World-class education, <br><em class="italic font-medium pr-1 font-serif text-[#1a1a1a]">delivered anywhere.</em>
+                </h2>
+                <div class="font-sans text-[17px] text-[#4a4a4a] leading-[1.7] space-y-6 font-light pt-2">
+                    <p>Mapúa IDL doesn't simply replicate the classroom — we reinvent it. Through the Ubiquitous Online Experience (UOX) framework, students engage with a fully asynchronous, globally informed curriculum built for the digital workforce of tomorrow.</p>
+                    <p>Every program is designed for outcomes: rigorous, industry-aligned, and accessible from any time zone. Our graduates leave with both the credentials and the digital fluency to lead.</p>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 order-last md:order-last">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <img loading="lazy" src="assets/img/overview.webp" alt="Modern student learning online" class="w-full h-auto object-cover aspect-[4/3] transform hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 border border-black/10 rounded-2xl pointer-events-none"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- The UOX Advantage Section -->
+    <section class="py-20 px-8 md:px-16 lg:px-32 relative z-20 border-b border-[#e5e0d3]">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 md:gap-24">
+
+            <!-- SECTION A -->
+            <div>
+                <div class="font-mono text-[10px] tracking-[0.25em] font-medium text-[#A62D38] uppercase mb-8">
+                    // Section A
+                </div>
+                <h3 class="font-serif text-[28px] text-[#1a1a1a] mb-4">Why IDL</h3>
+                <p class="font-sans text-[15px] text-[#555] mb-12 font-light">What sets the Mapúa Institute for Digital Learning apart.</p>
+
+                <ul class="space-y-8">
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Globally informed curriculum</strong> built in partnership with ASU-CINTANA, opening international content and frameworks to every learner.
+                        </p>
+                    </li>
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Award-winning digital infrastructure</strong> — recognized with the Wharton Gold Award for Digital Readiness.
+                        </p>
+                    </li>
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Full CHED compliance</strong> for Open and Distance eLearning (ODeL), with government-recognized credentials.
+                        </p>
+                    </li>
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Asynchronous and flexible</strong> — designed for working professionals and learners across time zones.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- SECTION B -->
+            <div>
+                <div class="font-mono text-[10px] tracking-[0.25em] font-medium text-[#A62D38] uppercase mb-8">
+                    // Section B
+                </div>
+                <h3 class="font-serif text-[28px] text-[#1a1a1a] mb-4">The UOX Engine</h3>
+                <p class="font-sans text-[15px] text-[#555] mb-12 font-light">The digital architecture that powers every program.</p>
+
+                <ul class="space-y-8">
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Outcome-based modular design</strong> aligning every lesson, activity, and assessment to measurable competencies.
+                        </p>
+                    </li>
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Multi-modal delivery</strong> blending video lectures, interactive media, simulations, and live mentor sessions.
+                        </p>
+                    </li>
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Quality Matters-aligned</strong> — every course audited against international standards for online instructional design.
+                        </p>
+                    </li>
+                    <li class="flex gap-5">
+                        <div class="w-5 h-[1px] bg-[#dcb360] mt-[10px] shrink-0"></div>
+                        <p class="font-sans text-[15px] text-[#4a4a4a] leading-[1.6]">
+                            <strong class="font-medium text-[#1a1a1a]">Top-tier security and equity</strong> — secure, inclusive, and accessible learning environments by design.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Programs / Pillars Section -->
+    <section class="py-20 px-8 md:px-16 lg:px-32 relative z-20">
+        <div class="max-w-6xl mx-auto mb-16 flex flex-col md:flex-row gap-12 md:gap-24 items-end">
+            <div class="md:w-1/2">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="h-[1px] w-8 bg-[#dcb360]"></div>
+                    <div class="font-mono text-[11px] tracking-[0.25em] font-medium text-[#A62D38] uppercase">
+                        Our Pillars
+                    </div>
+                </div>
+                <h2 class="font-serif text-5xl lg:text-[52px] leading-[1.1] text-[#1a1a1a] tracking-tight">
+                    Three foundations of <em class="italic font-medium pr-1 text-[#A62D38] font-serif">excellence.</em>
+                </h2>
+            </div>
+            <div class="md:w-1/2">
+                <p class="font-sans text-[17px] text-[#4a4a4a] leading-[1.6] font-light max-w-lg mb-2">
+                    Every IDL program is anchored in three commitments — global reach, award-winning technology, and uncompromised academic standards.
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto border-t border-l border-[#e5e0d3]">
+            <div class="grid grid-cols-1 md:grid-cols-3">
+                <!-- 01 -->
+                <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                        <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">01</span>
+                    </div>
+                    <div class="text-[#A62D38] text-2xl mb-5"><i class="fa-solid fa-globe"></i></div>
+                    <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Global Reach</h4>
+                    <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                        Unparalleled access to global content and international frameworks through our strategic ASU-CINTANA alliance.
+                    </p>
+                </div>
+                <!-- 02 -->
+                <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                        <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">02</span>
+                    </div>
+                    <div class="text-[#A62D38] text-2xl mb-5"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Award-Winning Technology</h4>
+                    <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                        Recognized globally — proudly holding the Wharton Gold Award for Digital Readiness, with top-tier data security and equity.
+                    </p>
+                </div>
+                <!-- 03 -->
+                <div class="border-b border-r border-[#e5e0d3] p-10 hover:bg-white/40 transition-colors">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-3 h-[1px] bg-[#dcb360]"></div>
+                        <span class="font-mono text-[10px] tracking-[0.2em] text-[#dcb360]">03</span>
+                    </div>
+                    <div class="text-[#A62D38] text-2xl mb-5"><i class="fa-solid fa-certificate"></i></div>
+                    <h4 class="font-serif text-[22px] text-[#A62D38] mb-4 font-normal">Uncompromised Standards</h4>
+                    <p class="font-sans text-[14px] text-[#555] leading-[1.6] font-light">
+                        Full compliance with CHED standards for Open and Distance eLearning (ODeL), holding full Government Recognition.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Explore UOx Ecosystem Section (Teasers) -->
+    <section class="py-24 px-8 md:px-16 lg:px-32 relative z-20 bg-[#121212]">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-4 mb-8 justify-center">
+                <div class="h-[1px] w-8 bg-[#dcb360]"></div>
+                <div class="font-mono text-[11px] tracking-[0.25em] font-medium text-[#dcb360] uppercase">
+                    The UOx Ecosystem
+                </div>
+                <div class="h-[1px] w-8 bg-[#dcb360]"></div>
+            </div>
+            <h2 class="font-serif text-4xl md:text-5xl lg:text-[44px] leading-[1.1] text-white tracking-tight text-center mb-16">
+                Discover your <em class="italic font-medium pr-1 text-[#dcb360] font-serif">digital campus.</em>
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Teaser 1 -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-10 hover:bg-white/10 transition-colors group relative overflow-hidden flex flex-col h-full rounded-sm">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-[#dcb360] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="text-[#dcb360] text-3xl mb-6"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3 class="font-serif text-[24px] text-white mb-3">Academic Programs</h3>
+                    <p class="font-sans text-[14px] text-[#d1d5db] leading-[1.6] font-light mb-8 flex-grow">
+                        Explore our 9 fully online undergraduate degrees built for outcome-based global competitiveness.
+                    </p>
+                    <a href="programs.html" class="font-mono text-[10px] tracking-[0.2em] text-white uppercase flex items-center gap-2 group-hover:text-[#dcb360] transition-colors">
+                        View Programs <i class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Teaser 2 -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-10 hover:bg-white/10 transition-colors group relative overflow-hidden flex flex-col h-full rounded-sm">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-[#dcb360] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="text-[#dcb360] text-3xl mb-6"><i class="fa-solid fa-users"></i></div>
+                    <h3 class="font-serif text-[24px] text-white mb-3">Student Success</h3>
+                    <p class="font-sans text-[14px] text-[#d1d5db] leading-[1.6] font-light mb-8 flex-grow">
+                        Worried about learning alone? Discover our proactive 360° human support ecosystem.
+                    </p>
+                    <a href="student_success.html" class="font-mono text-[10px] tracking-[0.2em] text-white uppercase flex items-center gap-2 group-hover:text-[#dcb360] transition-colors">
+                        Learn More <i class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Teaser 3 -->
+                <div class="bg-white/5 backdrop-blur-md border border-white/10 p-10 hover:bg-white/10 transition-colors group relative overflow-hidden flex flex-col h-full rounded-sm">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-[#dcb360] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                    <div class="text-[#dcb360] text-3xl mb-6"><i class="fa-solid fa-circle-question"></i></div>
+                    <h3 class="font-serif text-[24px] text-white mb-3">FAQ & Admissions</h3>
+                    <p class="font-sans text-[14px] text-[#d1d5db] leading-[1.6] font-light mb-8 flex-grow">
+                        Get clarity on tuition, the MPASS assessment, and the technical integrity of online exams.
+                    </p>
+                    <a href="faq.html" class="font-mono text-[10px] tracking-[0.2em] text-white uppercase flex items-center gap-2 group-hover:text-[#dcb360] transition-colors">
+                        Get Answers <i class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Loader Script -->
+    <script>
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('page-loader');
+            // Give it a tiny delay so the beautiful animation is seen before removing it
+            
+                loader.classList.add('loaded');
+                setTimeout(() => { if(loader) loader.remove(); }, 800);
+        });
+    </script>
+
+    <script src="assets/js/nav.js" defer></script>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    <script src="assets/js/footer.js" defer></script>
+
+</body>
+</html>
