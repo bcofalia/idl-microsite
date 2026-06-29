@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-mapuared: #C8102E;
+  --color-mapuagold: #d4af37;
+  --color-obsidian: #0d0d0d;
+}
+
+/* Safelist: classes applied dynamically via classList.add() in nav.js — must be present in the build */
+@source inline("bg-transparent border-transparent bg-[#0d0d0d]/95 backdrop-blur-md border-b border-white/10 py-4 py-5 hover:-translate-y-0.5");
